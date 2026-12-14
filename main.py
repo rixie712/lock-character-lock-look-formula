@@ -1,7 +1,7 @@
 import os
 
-# First draft of the entry.
-ENTRY = "1) Reference sheet with face, hair, outfit, palette. 2) Prompt template with action, camera, light, negative prompt. 3) Same seed and reference image every clip."
+# Sharpened draft: concrete details added.
+ENTRY = "1) ANCHOR reference sheet CHAR-v1. 2) PROMPT with anchors, action, camera, light, negative prompt. 3) Same seed/reference/LoRA, locked wardrobe and props. 4) One voice profile, dialogue first, lip-sync, ducked music. 5) Deflicker, upscale, export."
 
 
 def main():
